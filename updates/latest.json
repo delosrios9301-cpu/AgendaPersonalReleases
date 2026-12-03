@@ -1,8 +1,8 @@
 {
   "packageName": "com.agendapersonaldomicilios",
-  "versionCode": 88,
-  "versionName": "4.0.5",
-  "apkUrl": "https://github.com/delosrios9301-cpu/AgendaPersonalReleases/releases/download/v4.0.5/AgendaPersonal-4.0.5.apk",
-  "sha256": "fe3b868c1c34e0feba62f65973e7b1531f005d2fadeb6124173eca4abb9736fd",
+  "versionCode": 89,
+  "versionName": "4.0.6",
+  "apkUrl": "https://github.com/delosrios9301-cpu/AgendaPersonalReleases/releases/download/v4.0.6/AgendaPersonal-4.0.6.apk",
+  "sha256": "836376389eaa31d49a5a8111b07826a8f1e61cb7a7fca72256670644a88f59c9",
   "signerSha256": "5d9ebcdba5af6033bdeba1432a11a40c281f9330d762a327f5f56a11c62aabe2"
 }
